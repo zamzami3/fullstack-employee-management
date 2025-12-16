@@ -1,4 +1,5 @@
 # fullstack-employee-management
+<<<<<<< HEAD
 
 Full-stack Employee Management project — React + Vite frontend and Laravel API backend for UTS Project semester 3
 
@@ -23,3 +24,6 @@ git pull origin main --allow-unrelated-histories
 git add .
 git commit -m "Merge remote README"
 git push -u origin main
+=======
+Full-stack Employee Management project with React + Vite frontend and Laravel API backend for UTS Project semester 3
+>>>>>>> c82a4e03997f4a489b8dd53d04295d0dd043eacc
