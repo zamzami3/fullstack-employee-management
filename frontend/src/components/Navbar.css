@@ -1,0 +1,5 @@
+/* Navbar styles now handled mostly via Tailwind + index.css variables */
+.navbar-placeholder {
+  /* kept for legacy usages if any */
+}
+  

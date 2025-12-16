@@ -1,0 +1,278 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Color tokens (match Tailwind extended colors) */
+  --color-sidebar: #1E293B;
+  --color-body-soft: #F1F0E8;
+  --color-body-soft-alt: #F1F5F9;
+  --color-tablehead: #89A8B2;
+  --color-text-main: #334155;
+  --color-hadir-bg: #D1FAE5;
+  --color-hadir-text: #065F46;
+  --color-alpa-bg: #FEE2E2;
+  --color-alpa-text: #991B1B;
+  --color-cuti-bg: #DBEAFE;
+  --color-cuti-text: #1E40AF;
+  --color-primary: #2563EB;
+
+  color-scheme: light dark;
+  color: var(--color-text-main);
+  background-color: var(--color-body-soft);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  background-color: var(--color-body-soft);
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  color:#89A8B2;
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: transparent;
+  color: var(--color-text-main);
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* tambahan */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid rgba(0,0,0,0.08);
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+thead {
+  background-color: var(--color-tablehead);
+  color: white;
+}
+
+/* nicer table striping */
+tbody tr:nth-child(odd) td {
+  background-color: rgba(255,255,255,0.92);
+}
+
+/* badge utilities */
+.badge-hadir {
+  background-color: var(--color-hadir-bg);
+  color: var(--color-hadir-text);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.badge-alpa {
+  background-color: var(--color-alpa-bg);
+  color: var(--color-alpa-text);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+.badge-cuti {
+  background-color: var(--color-cuti-bg);
+  color: var(--color-cuti-text);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* primary button */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+/* small helpers for card/table layout */
+.card-pane {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(16,24,40,0.06);
+  padding: 1rem;
+}
+
+/* Animations for form card and interactive buttons */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.995);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card-pane {
+  animation: fadeDown 220ms cubic-bezier(.2,.9,.2,1);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: transform 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37,99,235,0.12);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* small fade for table rows when they change */
+tbody tr td {
+  transition: background-color 200ms ease, color 150ms ease;
+}
+
+/* Page container */
+.page-inner {
+  max-width: 1100px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+}
+
+/* Headings */
+h1.page-title {
+  color: var(--color-tablehead);
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+}
+
+/* Table improvements */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead th {
+  background-color: var(--color-tablehead);
+  color: white;
+  text-align: left;
+  padding: 14px 18px;
+  font-weight: 700;
+}
+
+tbody td {
+  padding: 14px 18px;
+  border-top: 1px solid rgba(16,24,40,0.04);
+  color: var(--color-text-main);
+}
+
+tbody tr:hover td {
+  background-color: rgba(37,99,235,0.03);
+}
+
+/* Action buttons */
+.btn-edit {
+  background: #F59E0B; /* warm yellow */
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+  margin-right: 8px;
+}
+.btn-edit:hover { filter: brightness(0.95); transform: translateY(-1px); }
+.btn-delete {
+  background: #EF4444; /* red-500 */
+  color: white;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  border: none;
+}
+.btn-delete:hover { filter: brightness(0.95); transform: translateY(-1px); }
+
+/* Inputs inside card should fill width on desktop */
+.card-pane input,
+.card-pane select,
+.card-pane textarea {
+  width: 100%;
+}
+
+/* Form control defaults to ensure readable text on light backgrounds */
+input, textarea, select {
+  background-color: #ffffff;
+  color: var(--color-text-main);
+  border: 1px solid rgba(16,24,40,0.08);
+  padding: 0.5rem 0.75rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #94a3b8;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.12);
+  border-color: var(--color-primary);
+}

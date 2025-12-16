@@ -1,0 +1,16 @@
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-error.log*
+
+# Laravel / PHP
+/vendor/
+/.env
+/.env.local
+storage/*.key
+/public/storage
+
+# Common
+.DS_Store
+.vscode/ 
