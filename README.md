@@ -5,3 +5,21 @@ Full-stack Employee Management project — React + Vite frontend and Laravel API
 Structure:
 - frontend/   (React + Vite + Tailwind)
 - backend/    (Laravel API)
+
+
+---
+## add github
+1. cd C:\xampp\htdocs\fullstack-employee-management
+2. git init
+3. git add .
+4. git commit -m "Initial import: frontend and backend"
+5. git remote add origin https://github.com/zamzami3/fullstack-employee-management.git
+
+## Ambil remote dan gabungkan histori (akan membuat merge commit jika diperlukan)
+git fetch origin
+git pull origin main --allow-unrelated-histories
+
+## Selesaikan konflik jika ada, lalu:
+git add .
+git commit -m "Merge remote README"
+git push -u origin main
